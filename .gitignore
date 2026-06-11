@@ -1,6 +1,6 @@
 # Default ignored files
 /shelf/
-/workspace.xml
+/.idea/workspace.xml
 # Editor-based HTTP Client requests
 /httpRequests/
 # Ignored default folder with query files
@@ -8,5 +8,21 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# Gradle
+.gradle/
 build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Minecraft run directory (VERY important for mod dev)
 run/
+logs/
+crash-reports/
+
+# OS junk
+.DS_Store
+Thumbs.db

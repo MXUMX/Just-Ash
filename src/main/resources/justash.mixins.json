@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.alostmagic.justash.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LavaFluidMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
